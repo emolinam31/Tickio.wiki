@@ -14,7 +14,7 @@ Desarrollar una aplicación web intuitiva, moderna y eficiente que permita a los
 
 ## 3. Diagramas
 ### Diagrama de clases:
-<img src="" alt="Logo" width="300" height="200">
+<img src="https://github.com/user-attachments/assets/62fa26d8-29b0-4aeb-a568-9f5bba656cb2" alt="Logo" width="300" height="200">
 
 ### Diagrama de arquitectura (MVT):
 
@@ -81,11 +81,11 @@ Tickio/
 [README.md File](https://github.com/emolinam31/Tickio/blob/main/README.md)
 
 ### Funcionalidades interesantes
-- Dashboard de Administrador con Estadísticas
+- Dashboard de Administrador con Estadísticas:
 Esta funcionalidad permite al administrador estar pendiente de como progresan sus eventos/ventas en base a lo que se va realizando.
-- Búsqueda de eventos
+- Búsqueda de eventos:
 El usuario es capaz de visualizar y buscar los eventos en base a palabras claves.
-- Creación de QR de boletos
+- Creación de QR de boletos:
 Al comprar un evento, el ticket se crea en forma QR para el usuario poder visualizarlo.
-- Filtros de Búsqueda
+- Filtros de Búsqueda:
 El usuario también puede utilizar filtros de búsqueda para poder encontrar eventos que le interesen en base a temas generales.
