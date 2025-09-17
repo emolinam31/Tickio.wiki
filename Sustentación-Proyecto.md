@@ -1,9 +1,9 @@
 # Tickio
 
 ## 1. Identidad del equipo
-### Nombre: **Tickio**
+### Nombre: **"Tickio"**
 ### Logo:
-<img src="https://github.com/user-attachments/assets/377d0095-bfec-4506-92a9-78b1905c3a4a" alt="Logo" width="300" height="200">
+<img src="https://github.com/user-attachments/assets/377d0095-bfec-4506-92a9-78b1905c3a4a" alt="Logo" width="400" height="270">
 
 ## 2. Modelo verbal definitivo
 ### **Elevator Pitch**
@@ -14,7 +14,7 @@ Desarrollar una aplicación web intuitiva, moderna y eficiente que permita a los
 
 ## 3. Diagramas
 ### Diagrama de clases:
-<img src="https://github.com/user-attachments/assets/62fa26d8-29b0-4aeb-a568-9f5bba656cb2" alt="Logo" width="300" height="200">
+<img src="https://github.com/user-attachments/assets/62fa26d8-29b0-4aeb-a568-9f5bba656cb2" alt="Logo" width="700" height="500">
 
 ### Diagrama de arquitectura (MVT):
 
@@ -77,15 +77,28 @@ Tickio/
 - templates/about.html: página estática “About”.
 
 ## 5. Requisitos técnicos globales
-### Archivo README.md con instrucciones de ejecución.
+### Archivo README.md con instrucciones de ejecución
 [README.md File](https://github.com/emolinam31/Tickio/blob/main/README.md)
 
 ### Funcionalidades interesantes
-- Dashboard de Administrador con Estadísticas:
-Esta funcionalidad permite al administrador estar pendiente de como progresan sus eventos/ventas en base a lo que se va realizando.
-- Búsqueda de eventos:
-El usuario es capaz de visualizar y buscar los eventos en base a palabras claves.
-- Creación de QR de boletos:
-Al comprar un evento, el ticket se crea en forma QR para el usuario poder visualizarlo.
-- Filtros de Búsqueda:
-El usuario también puede utilizar filtros de búsqueda para poder encontrar eventos que le interesen en base a temas generales.
+**- Dashboard de Administrador con Estadísticas:**
+Esta funcionalidad permite al administrador estar pendiente de como progresan sus eventos/ventas en base a lo que se va realizando y sus respectivas estadísticas.
+
+<img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/c175e0b7-2cfb-4c45-a736-cbaaefd4fc82" />
+
+
+**- Búsqueda de eventos:**
+El usuario es capaz de visualizar y buscar los eventos en base a palabras claves o frases.
+
+<img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/465bba08-1a51-40ba-8db0-dc17d3137c46" />
+
+**- Creación de QR de boletos:**
+Al comprar un evento, el ticket se crea en forma QR para el usuario poder visualizarlo en forma de imagen mediante las librerías .
+
+<img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/b6fbf29d-b7a9-4793-987a-6d78f40b75d1" />
+
+
+**- Filtros de Búsqueda:**
+El usuario también puede utilizar filtros de búsqueda para poder encontrar eventos que le interesen en base a temas generales y predeterminados.
+
+<img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/ca311902-a322-4164-9cc7-86d397cf2c84" />
