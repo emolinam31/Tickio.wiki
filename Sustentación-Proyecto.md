@@ -26,6 +26,9 @@ Tickio está dirigido principalmente a asistentes (jóvenes y adultos que buscan
 ### Link Repositorio con Código: 
 [Github Repository Link](https://github.com/emolinam31/Tickio)
 
+### Github Projects Backlog:
+[Github Projects Link](https://github.com/users/emolinam31/projects/4)
+
 
 ### Arquitectura y decisiones
 **MVT (Django):**
