@@ -23,8 +23,9 @@ Tickio está dirigido principalmente a asistentes (jóvenes y adultos que buscan
 
 
 ## 4. Implementación en Django
-### Link Repository: 
+### Link Repositorio con Código: 
 [Github Repository Link](https://github.com/emolinam31/Tickio)
+
 
 ### Arquitectura y decisiones
 **MVT (Django):**
@@ -106,3 +107,8 @@ Al comprar un evento, el ticket se crea en forma QR para el usuario poder visual
 El usuario puede utilizar filtros de búsqueda para poder encontrar eventos que le interesen en base a temas generales y predeterminados por el sistema.
 
 <img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/ca311902-a322-4164-9cc7-86d397cf2c84" />
+
+
+## 6. Entrega Final
+### Link Diapositivas Sustentación:
+[Tickio Presentación](https://docs.google.com/presentation/d/1Tl9Uiazba1cY6jSiUs8qkounApxHGf_-g51LE7fgva4/edit?usp=sharing)
