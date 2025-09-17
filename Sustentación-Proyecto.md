@@ -1,7 +1,7 @@
 # Tickio
 
 ## 1. Identidad del equipo
-### Nombre: **"Tickio"**
+### Nombre: "Tickio"
 ### Logo:
 <img src="https://github.com/user-attachments/assets/377d0095-bfec-4506-92a9-78b1905c3a4a" alt="Logo" width="400" height="270">
 
@@ -10,13 +10,17 @@
 ¿Alguna vez has querido asistir a un evento y te diste cuenta demasiado tarde, o tuviste problemas para comprar tu entrada? Eso es justo lo que queremos evitar. Nuestra aplicación web está diseñada para que reservar eventos y comprar boletos sea un proceso fácil, rápido y sin complicaciones. Desde cualquier dispositivo, los usuarios pueden explorar eventos disponibles en su ciudad, filtrar por categoría o fecha, y asegurar su lugar en solo unos pocos pasos, todo en una plataforma intuitiva y segura.
 Para organizadores: publicar eventos, gestionar asistentes y ver estadísticas de ventas en un panel claro y sencillo.
 ### **Objetivo** 
-Desarrollar una aplicación web intuitiva, moderna y eficiente que permita a los usuarios explorar, reservar y adquirir boletos de manera rápida y segura, mejorando la experiencia de gestión y asistencia y sirviendo además como red de eventos.
+Desarrollar una aplicación web intuitiva, moderna y eficiente que permita a los usuarios explorar, reservar y adquirir boletos para eventos de manera rápida y segura, mejorando significativamente la experiencia de gestión y asistencia a eventos tanto para asistentes como para organizadores. A su vez siendo una red de eventos e integración de estos para mayor facilidad e interés de los usuarios.
+### **Alcance**
+Tickio está dirigido principalmente a asistentes (jóvenes y adultos que buscan conciertos, teatro, festivales y talleres) que necesitan descubrir eventos y comprar entradas de forma rápida y segura con ticket QR; y a organizadores independientes que desean publicar y vender sus eventos con control de aforo, validación en puerta y reportes básicos. De forma secundaria beneficia a sedes/venues que requieren acceso ágil y métricas de ocupación, y a comunidades/medios y marcas interesadas en difundir eventos o activar promociones. Foco inicial: Colombia (áreas urbanas) con un MVP web que prioriza simplicidad, costos bajos y tiempos de compra cortos.
 
 ## 3. Diagramas
 ### Diagrama de clases:
-<img src="https://github.com/user-attachments/assets/62fa26d8-29b0-4aeb-a568-9f5bba656cb2" alt="Logo" width="700" height="500">
+<img src="https://github.com/user-attachments/assets/62fa26d8-29b0-4aeb-a568-9f5bba656cb2" width="700" height="500">
 
 ### Diagrama de arquitectura (MVT):
+<img width="700" height="400" src="https://github.com/user-attachments/assets/9e345ad9-4461-4040-af34-cafd21503ca8" />
+
 
 ## 4. Implementación en Django
 ### Link Repository: 
@@ -87,18 +91,18 @@ Esta funcionalidad permite al administrador estar pendiente de como progresan su
 <img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/c175e0b7-2cfb-4c45-a736-cbaaefd4fc82" />
 
 
-**- Búsqueda de eventos:**
+**- Búsqueda por palabras clave:**
 El usuario es capaz de visualizar y buscar los eventos en base a palabras claves o frases.
 
 <img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/465bba08-1a51-40ba-8db0-dc17d3137c46" />
 
-**- Creación de QR de boletos:**
-Al comprar un evento, el ticket se crea en forma QR para el usuario poder visualizarlo en forma de imagen mediante las librerías .
+**- Creación Boletos QR:**
+Al comprar un evento, el ticket se crea en forma QR para el usuario poder visualizarlo en forma de imagen mediante las librerías y el uso del id y código único.
 
 <img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/b6fbf29d-b7a9-4793-987a-6d78f40b75d1" />
 
 
 **- Filtros de Búsqueda:**
-El usuario también puede utilizar filtros de búsqueda para poder encontrar eventos que le interesen en base a temas generales y predeterminados.
+El usuario puede utilizar filtros de búsqueda para poder encontrar eventos que le interesen en base a temas generales y predeterminados por el sistema.
 
 <img width="700" height="340" alt="image" src="https://github.com/user-attachments/assets/ca311902-a322-4164-9cc7-86d397cf2c84" />
